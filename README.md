@@ -7,7 +7,6 @@ Cистема управления наказаниями (ban/gag/mute) и пр
 - **beautybans_admins.sma** — управление правами администраторов
 - **beautybans_punishments.sma** — выдача/снятие наказаний
 - **include/beautybans.inc** — библиотека для взаимодействия с API
-- **5 конфигов** — настройка API, причины наказаний, временные интервалы
 
 ## Требования
 
@@ -18,14 +17,14 @@ Cистема управления наказаниями (ban/gag/mute) и пр
 
 ## Установка
 
-1. Скомпилируйте плагины
-2. Разместите `.amxx` файлы в `addons/amxmodx/plugins/`
-3. Добавьте плагины в `plugins.ini`
-4. Настройте конфиги в `addons/amxmodx/configs/beautybans/`:
+1. Скомпилировать плагины
+2. Закинуть `.amxx` файлы в `addons/amxmodx/plugins/`
+3. Добавить плагины в `plugins.ini`
+4. Настроить конфиги `addons/amxmodx/configs/beautybans/`:
    - `beautybans.cfg` — URL API и токен сервера
    - `beautybans_admins.cfg` — режим кэширования
    - `ban_reasons.ini` / `unban_reasons.ini` — причины наказаний
-   - `timings.ini` — временные интервалы для меню
+   - `timings.ini` — временные интервалы для наказаний
 
 ## Конфигурация
 
