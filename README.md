@@ -12,7 +12,7 @@ Cистема управления наказаниями (ban/gag/mute) и пр
 
 - AMX Mod X 1.9+
 - ReAPI (ReGameDLL)
-- Модули: `easy_http`, `json` (parson)
+- Модули: `easy_http`, `json` (компиляция)
 - [Backend с REST API](https://github.com/qwingel/BeautyBans)
 
 ## Установка
